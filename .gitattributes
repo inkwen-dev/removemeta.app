@@ -1,0 +1,11 @@
+# Preserve the original bytes of downloadable sample assets.
+samples/*.jpg -text -diff
+samples/*.png -text -diff
+samples/*.gif -text -diff
+samples/*.mp4 -text -diff
+samples/*.mov -text -diff
+samples/*.webm -text -diff
+samples/*.pdf -text -diff
+samples/*.docx -text -diff
+samples/*.mp3 -text -diff
+samples/*.wav -text -diff
